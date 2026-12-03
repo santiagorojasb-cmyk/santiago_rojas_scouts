@@ -1,0 +1,3017 @@
+{
+  "_tipos": {
+    "imagen": {
+      "slot_imagen": "string (SUBIR_IMAGEN_AQUI)",
+      "src": "string (\"\" hasta subir)",
+      "alt": "string"
+    },
+    "fotografia": "array<{slot:int,src:string}> (5 slots)",
+    "interacciones": {
+      "gustar": "int>=0",
+      "comentario": "int>=0",
+      "compartir": "int>=0",
+      "guardados": "int>=0"
+    },
+    "etiqueta": {
+      "texto": "string",
+      "clase_color": "enum(clases_color_permitidas)"
+    },
+    "visto": "boolean",
+    "nombre_usuario|nombre_grupo|nombre_clan|nombre_rama": "string"
+  },
+  "catalogos": {
+    "clases_color_permitidas": [
+      "t_lobatos",
+      "t_explos",
+      "t_pios",
+      "t_roberts",
+      "t_scout"
+    ],
+    "etiquetas": {
+      "ramas": [
+        {
+          "texto": "Lobatos",
+          "clase_color": "t_lobatos"
+        },
+        {
+          "texto": "Exploradores",
+          "clase_color": "t_explos"
+        },
+        {
+          "texto": "Pioneros",
+          "clase_color": "t_pios"
+        },
+        {
+          "texto": "Roberts",
+          "clase_color": "t_roberts"
+        }
+      ],
+      "secciones": [
+        {
+          "texto": "Historia",
+          "clase_color": "t_scout"
+        },
+        {
+          "texto": "Mística",
+          "clase_color": "t_scout"
+        },
+        {
+          "texto": "Proyectos",
+          "clase_color": "t_scout"
+        },
+        {
+          "texto": "Galería",
+          "clase_color": "t_scout"
+        },
+        {
+          "texto": "Scout",
+          "clase_color": "t_scout"
+        }
+      ],
+      "enlaces_sociales": [
+        {
+          "texto": "Ubicación",
+          "clase_color": "t_explos"
+        },
+        {
+          "texto": "Instagram",
+          "clase_color": "t_pios"
+        },
+        {
+          "texto": "Facebook",
+          "clase_color": "t_lobatos"
+        },
+        {
+          "texto": "WhatsApp",
+          "clase_color": "t_scout"
+        },
+        {
+          "texto": "Drive",
+          "clase_color": "t_roberts"
+        }
+      ]
+    }
+  },
+  "paginas": {
+    "indexFeedPrincipal.html": {
+      "parte_Superior": {
+        "menu_Superior": {
+          "pestanas": [
+            {
+              "texto": "Perfil",
+              "aria_label": "Perfil",
+              "controla": "resultadosPerfil"
+            },
+            {
+              "texto": "Buscar",
+              "aria_label": "Buscar",
+              "controla": "resultadosBusqueda"
+            },
+            {
+              "texto": "Notificaciones",
+              "aria_label": "Notificaciones",
+              "controla": "resultadosNotif"
+            }
+          ]
+        },
+        "c_ResultadosBusqueda": {
+          "resultados": [
+            {
+              "nombre_grupo": "",
+              "foto_perfil": {
+                "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                "src": "",
+                "alt": ""
+              }
+            }
+          ]
+        },
+        "c_ResultadosPerfil": {
+          "opciones": [
+            {
+              "texto": "Perfil",
+              "icono": "editarPVector.svg"
+            },
+            {
+              "texto": "Cerrar sesión",
+              "icono": "cerrarVector.svg"
+            }
+          ]
+        },
+        "c_ResultadosNotif": {
+          "notificaciones": [
+            {
+              "nombre_grupo": "",
+              "visto": false,
+              "mensaje": ""
+            }
+          ]
+        }
+      },
+      "c_papelFondo": {
+        "posts": [
+          {
+            "clase": "c_PostH",
+            "autor": {
+              "nombre_grupo": "",
+              "foto_perfil_grupo": {
+                "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                "src": "",
+                "alt": ""
+              }
+            },
+            "etiquetas": [],
+            "fotografia": [
+              {
+                "slot": 1,
+                "src": ""
+              },
+              {
+                "slot": 2,
+                "src": ""
+              },
+              {
+                "slot": 3,
+                "src": ""
+              },
+              {
+                "slot": 4,
+                "src": ""
+              },
+              {
+                "slot": 5,
+                "src": ""
+              }
+            ],
+            "interacciones": {
+              "gustar": 0,
+              "comentario": 0,
+              "compartir": 0,
+              "guardados": 0
+            },
+            "c_Comentario": {
+              "comentarioNew": {
+                "nombre_usuario": "",
+                "foto_perfil": {
+                  "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                  "src": "",
+                  "alt": ""
+                },
+                "texto": "",
+                "boton": "Enviar"
+              },
+              "comentarios": [
+                {
+                  "nombre_usuario": "",
+                  "foto_perfil": {
+                    "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                    "src": "",
+                    "alt": ""
+                  },
+                  "texto": "",
+                  "interacciones": {
+                    "gustar": 0,
+                    "comentario": 0
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "clase": "c_PostV",
+            "autor": {
+              "nombre_grupo": "",
+              "foto_perfil_grupo": {
+                "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                "src": "",
+                "alt": ""
+              }
+            },
+            "etiquetas": [],
+            "fotografia": [
+              {
+                "slot": 1,
+                "src": ""
+              },
+              {
+                "slot": 2,
+                "src": ""
+              },
+              {
+                "slot": 3,
+                "src": ""
+              },
+              {
+                "slot": 4,
+                "src": ""
+              },
+              {
+                "slot": 5,
+                "src": ""
+              }
+            ],
+            "interacciones": {
+              "gustar": 0,
+              "comentario": 0,
+              "compartir": 0,
+              "guardados": 0
+            },
+            "c_Comentario": {
+              "comentarioNew": {
+                "nombre_usuario": "",
+                "foto_perfil": {
+                  "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                  "src": "",
+                  "alt": ""
+                },
+                "texto": "",
+                "boton": "Enviar"
+              },
+              "comentarios": [
+                {
+                  "nombre_usuario": "",
+                  "foto_perfil": {
+                    "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                    "src": "",
+                    "alt": ""
+                  },
+                  "texto": "",
+                  "interacciones": {
+                    "gustar": 0,
+                    "comentario": 0
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "clase": "c_PostTxt",
+            "autor": {
+              "nombre_grupo": "",
+              "foto_perfil_grupo": {
+                "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                "src": "",
+                "alt": ""
+              }
+            },
+            "etiquetas": [
+              {
+                "texto": "",
+                "clase_color": ""
+              }
+            ],
+            "texto": [
+              {
+                "h2": "",
+                "p": ""
+              }
+            ],
+            "interacciones": {
+              "gustar": 0,
+              "comentario": 0,
+              "compartir": 0,
+              "guardados": 0
+            },
+            "c_Comentario": {
+              "comentarioNew": {
+                "nombre_usuario": "",
+                "foto_perfil": {
+                  "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                  "src": "",
+                  "alt": ""
+                },
+                "texto": "",
+                "boton": "Enviar"
+              },
+              "comentarios": [
+                {
+                  "nombre_usuario": "",
+                  "foto_perfil": {
+                    "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                    "src": "",
+                    "alt": ""
+                  },
+                  "texto": "",
+                  "interacciones": {
+                    "gustar": 0,
+                    "comentario": 0
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "c_nuevoPostTxt-Img": {
+        "nombre_grupo": "",
+        "foto_perfil": {
+          "slot_imagen": "SUBIR_IMAGEN_AQUI",
+          "src": "",
+          "alt": ""
+        },
+        "titulo": "",
+        "texto": "",
+        "panelFotos": [
+          {
+            "slot": 1,
+            "src": ""
+          },
+          {
+            "slot": 2,
+            "src": ""
+          },
+          {
+            "slot": 3,
+            "src": ""
+          },
+          {
+            "slot": 4,
+            "src": ""
+          },
+          {
+            "slot": 5,
+            "src": ""
+          }
+        ],
+        "etiquetas_disponibles": [
+          {
+            "texto": "Lobatos",
+            "clase_color": "t_lobatos"
+          },
+          {
+            "texto": "Exploradores",
+            "clase_color": "t_explos"
+          },
+          {
+            "texto": "Pioneros",
+            "clase_color": "t_pios"
+          },
+          {
+            "texto": "Roberts",
+            "clase_color": "t_roberts"
+          },
+          {
+            "texto": "Historia",
+            "clase_color": "t_scout"
+          },
+          {
+            "texto": "Mística",
+            "clase_color": "t_scout"
+          },
+          {
+            "texto": "Proyectos",
+            "clase_color": "t_scout"
+          },
+          {
+            "texto": "Galería",
+            "clase_color": "t_scout"
+          }
+        ],
+        "botones": [
+          {
+            "texto": "Cancelar",
+            "tipo": "button"
+          },
+          {
+            "texto": "Publicar",
+            "tipo": "submit"
+          }
+        ]
+      }
+    },
+    "indexPerfilGrupo.html": {
+      "parte_Superior": {
+        "menu_Superior": {
+          "pestanas": [
+            {
+              "texto": "Perfil",
+              "aria_label": "Perfil",
+              "controla": "resultadosPerfil"
+            },
+            {
+              "texto": "Buscar",
+              "aria_label": "Buscar",
+              "controla": "resultadosBusqueda"
+            },
+            {
+              "texto": "Notificaciones",
+              "aria_label": "Notificaciones",
+              "controla": "resultadosNotif"
+            }
+          ]
+        },
+        "c_ResultadosBusqueda": {
+          "resultados": [
+            {
+              "nombre_grupo": "",
+              "foto_perfil": {
+                "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                "src": "",
+                "alt": ""
+              }
+            }
+          ]
+        },
+        "c_ResultadosPerfil": {
+          "opciones": [
+            {
+              "texto": "Perfil",
+              "icono": "editarPVector.svg"
+            },
+            {
+              "texto": "Cerrar sesión",
+              "icono": "cerrarVector.svg"
+            }
+          ]
+        },
+        "c_ResultadosNotif": {
+          "notificaciones": [
+            {
+              "nombre_grupo": "",
+              "visto": false,
+              "mensaje": ""
+            }
+          ]
+        },
+        "c_PerfilGrupo_Box": {
+          "nombre_grupo": "",
+          "banner": {
+            "slot_imagen": "SUBIR_IMAGEN_AQUI",
+            "src": "",
+            "alt": ""
+          },
+          "foto_perfil": {
+            "slot_imagen": "SUBIR_IMAGEN_AQUI",
+            "src": "",
+            "alt": ""
+          },
+          "datos_cuenta": [
+            {
+              "etiqueta": "Seguidores",
+              "icono": "seguidoresVector.svg",
+              "valor": 0
+            },
+            {
+              "etiqueta": "Beneficiarios",
+              "icono": "beneficiariosVector.svg",
+              "valor": 0
+            }
+          ],
+          "descripcion": [
+            {
+              "campo": "",
+              "valor": ""
+            }
+          ],
+          "enlaces": [
+            {
+              "texto": "Ubicación",
+              "clase_color": "t_explos",
+              "url": ""
+            },
+            {
+              "texto": "Instagram",
+              "clase_color": "t_pios",
+              "url": ""
+            },
+            {
+              "texto": "Facebook",
+              "clase_color": "t_lobatos",
+              "url": ""
+            },
+            {
+              "texto": "WhatsApp",
+              "clase_color": "t_scout",
+              "url": ""
+            }
+          ],
+          "botones": [
+            {
+              "texto": "Asignar Administrador",
+              "accion": "abrir_panel",
+              "controla": "c_AsignarAdministrador",
+              "solo_rol": "administrador"
+            },
+            {
+              "texto": "Seguir",
+              "toggle": true,
+              "seguido": false
+            },
+            {
+              "texto": "Enviar Solicitud"
+            },
+            {
+              "texto": "Compartir"
+            }
+          ]
+        },
+        "c_EditarPerfil": {
+          "banner": {
+            "slot_imagen": "SUBIR_IMAGEN_AQUI",
+            "src": "",
+            "alt": ""
+          },
+          "foto_perfil": {
+            "slot_imagen": "SUBIR_IMAGEN_AQUI",
+            "src": "",
+            "alt": ""
+          },
+          "nombre_usuario": "",
+          "grupo": "",
+          "descripcion": [
+            {
+              "campo": "",
+              "valor": ""
+            }
+          ],
+          "boton_nuevo_enlace": {
+            "texto": "Nuevo Enlace",
+            "controla": "c_NuevoEnlace"
+          },
+          "c_NuevoEnlace": {
+            "campos": [
+              {
+                "id": "url",
+                "etiqueta": "URL",
+                "valor": ""
+              },
+              {
+                "id": "titulo",
+                "etiqueta": "Título",
+                "valor": ""
+              }
+            ],
+            "etiquetas_disponibles": [
+              {
+                "texto": "Lobatos",
+                "clase_color": "t_lobatos"
+              },
+              {
+                "texto": "Exploradores",
+                "clase_color": "t_explos"
+              },
+              {
+                "texto": "Pioneros",
+                "clase_color": "t_pios"
+              },
+              {
+                "texto": "Roberts",
+                "clase_color": "t_roberts"
+              },
+              {
+                "texto": "Scout",
+                "clase_color": "t_scout"
+              }
+            ],
+            "boton_guardar": "Guardar"
+          }
+        }
+      },
+      "c_GrpPestanas-c_papelFondo": {
+        "c_GrpPestanas": [
+          {
+            "texto": "",
+            "aria_label": "Recientes",
+            "controla": "c_papelFondo_Recientes"
+          },
+          {
+            "texto": "",
+            "aria_label": "Ramas",
+            "controla": "Grp_pestañas-resultadosNotif"
+          }
+        ],
+        "c_papelFondo_Recientes": {
+          "posts": [
+            {
+              "clase": "c_PostH",
+              "autor": {
+                "nombre_grupo": "",
+                "foto_perfil_grupo": {
+                  "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                  "src": "",
+                  "alt": ""
+                }
+              },
+              "etiquetas": [],
+              "fotografia": [
+                {
+                  "slot": 1,
+                  "src": ""
+                },
+                {
+                  "slot": 2,
+                  "src": ""
+                },
+                {
+                  "slot": 3,
+                  "src": ""
+                },
+                {
+                  "slot": 4,
+                  "src": ""
+                },
+                {
+                  "slot": 5,
+                  "src": ""
+                }
+              ],
+              "interacciones": {
+                "gustar": 0,
+                "comentario": 0,
+                "compartir": 0,
+                "guardados": 0
+              },
+              "c_Comentario": {
+                "comentarioNew": {
+                  "nombre_usuario": "",
+                  "foto_perfil": {
+                    "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                    "src": "",
+                    "alt": ""
+                  },
+                  "texto": "",
+                  "boton": "Enviar"
+                },
+                "comentarios": [
+                  {
+                    "nombre_usuario": "",
+                    "foto_perfil": {
+                      "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                      "src": "",
+                      "alt": ""
+                    },
+                    "texto": "",
+                    "interacciones": {
+                      "gustar": 0,
+                      "comentario": 0
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "clase": "c_PostV",
+              "autor": {
+                "nombre_grupo": "",
+                "foto_perfil_grupo": {
+                  "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                  "src": "",
+                  "alt": ""
+                }
+              },
+              "etiquetas": [],
+              "fotografia": [
+                {
+                  "slot": 1,
+                  "src": ""
+                },
+                {
+                  "slot": 2,
+                  "src": ""
+                },
+                {
+                  "slot": 3,
+                  "src": ""
+                },
+                {
+                  "slot": 4,
+                  "src": ""
+                },
+                {
+                  "slot": 5,
+                  "src": ""
+                }
+              ],
+              "interacciones": {
+                "gustar": 0,
+                "comentario": 0,
+                "compartir": 0,
+                "guardados": 0
+              },
+              "c_Comentario": {
+                "comentarioNew": {
+                  "nombre_usuario": "",
+                  "foto_perfil": {
+                    "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                    "src": "",
+                    "alt": ""
+                  },
+                  "texto": "",
+                  "boton": "Enviar"
+                },
+                "comentarios": [
+                  {
+                    "nombre_usuario": "",
+                    "foto_perfil": {
+                      "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                      "src": "",
+                      "alt": ""
+                    },
+                    "texto": "",
+                    "interacciones": {
+                      "gustar": 0,
+                      "comentario": 0
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "clase": "c_PostTxt",
+              "autor": {
+                "nombre_grupo": "",
+                "foto_perfil_grupo": {
+                  "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                  "src": "",
+                  "alt": ""
+                }
+              },
+              "etiquetas": [
+                {
+                  "texto": "",
+                  "clase_color": ""
+                }
+              ],
+              "texto": [
+                {
+                  "h2": "",
+                  "p": ""
+                }
+              ],
+              "interacciones": {
+                "gustar": 0,
+                "comentario": 0,
+                "compartir": 0,
+                "guardados": 0
+              },
+              "c_Comentario": {
+                "comentarioNew": {
+                  "nombre_usuario": "",
+                  "foto_perfil": {
+                    "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                    "src": "",
+                    "alt": ""
+                  },
+                  "texto": "",
+                  "boton": "Enviar"
+                },
+                "comentarios": [
+                  {
+                    "nombre_usuario": "",
+                    "foto_perfil": {
+                      "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                      "src": "",
+                      "alt": ""
+                    },
+                    "texto": "",
+                    "interacciones": {
+                      "gustar": 0,
+                      "comentario": 0
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "Grp_pestañas-resultadosNotif": {
+        "c_GrpPestanas": [
+          {
+            "texto": "",
+            "aria_label": "Lobatos",
+            "controla": "c_gruposRamas"
+          },
+          {
+            "texto": "",
+            "aria_label": "Exploradores",
+            "controla": "c_gruposRamas"
+          },
+          {
+            "texto": "",
+            "aria_label": "Pioneros",
+            "controla": "c_gruposRamas"
+          },
+          {
+            "texto": "",
+            "aria_label": "Roberts",
+            "controla": "c_gruposRamas"
+          }
+        ],
+        "ramas": [
+          {
+            "nombre_rama": "Lobatos",
+            "clase_color": "t_lobatos",
+            "clanes": [
+              {
+                "nombre_clan": "",
+                "icono": "scoutVector.svg"
+              }
+            ]
+          },
+          {
+            "nombre_rama": "Exploradores",
+            "clase_color": "t_explos",
+            "clanes": [
+              {
+                "nombre_clan": "",
+                "icono": "scoutVector.svg"
+              }
+            ]
+          },
+          {
+            "nombre_rama": "Pioneros",
+            "clase_color": "t_pios",
+            "clanes": [
+              {
+                "nombre_clan": "",
+                "icono": "scoutVector.svg"
+              }
+            ]
+          },
+          {
+            "nombre_rama": "Roberts",
+            "clase_color": "t_roberts",
+            "clanes": [
+              {
+                "nombre_clan": "",
+                "icono": "scoutVector.svg"
+              }
+            ]
+          }
+        ]
+      },
+      "c_AsignarAdministrador": {
+        "texto_instruccion": "Asigne un Administrador para el Grupo:",
+        "nombre_grupo": "",
+        "candidatos": [
+          {
+            "nombre_usuario": "",
+            "foto_perfil": {
+              "slot_imagen": "SUBIR_IMAGEN_AQUI",
+              "src": "",
+              "alt": ""
+            },
+            "es_administrador": false
+          }
+        ]
+      },
+      "c_nuevoPostTxt-Img": {
+        "nombre_grupo": "",
+        "foto_perfil": {
+          "slot_imagen": "SUBIR_IMAGEN_AQUI",
+          "src": "",
+          "alt": ""
+        },
+        "titulo": "",
+        "texto": "",
+        "panelFotos": [
+          {
+            "slot": 1,
+            "src": ""
+          },
+          {
+            "slot": 2,
+            "src": ""
+          },
+          {
+            "slot": 3,
+            "src": ""
+          },
+          {
+            "slot": 4,
+            "src": ""
+          },
+          {
+            "slot": 5,
+            "src": ""
+          }
+        ],
+        "etiquetas_disponibles": [
+          {
+            "texto": "Lobatos",
+            "clase_color": "t_lobatos"
+          },
+          {
+            "texto": "Exploradores",
+            "clase_color": "t_explos"
+          },
+          {
+            "texto": "Pioneros",
+            "clase_color": "t_pios"
+          },
+          {
+            "texto": "Roberts",
+            "clase_color": "t_roberts"
+          },
+          {
+            "texto": "Historia",
+            "clase_color": "t_scout"
+          },
+          {
+            "texto": "Mística",
+            "clase_color": "t_scout"
+          },
+          {
+            "texto": "Proyectos",
+            "clase_color": "t_scout"
+          },
+          {
+            "texto": "Galería",
+            "clase_color": "t_scout"
+          }
+        ],
+        "botones": [
+          {
+            "texto": "Cancelar",
+            "tipo": "button"
+          },
+          {
+            "texto": "Publicar",
+            "tipo": "submit"
+          }
+        ]
+      }
+    },
+    "indexPerfilRama.html": {
+      "parte_Superior": {
+        "menu_Superior": {
+          "pestanas": [
+            {
+              "texto": "Perfil",
+              "aria_label": "Perfil",
+              "controla": "resultadosPerfil"
+            },
+            {
+              "texto": "Buscar",
+              "aria_label": "Buscar",
+              "controla": "resultadosBusqueda"
+            },
+            {
+              "texto": "Notificaciones",
+              "aria_label": "Notificaciones",
+              "controla": "resultadosNotif"
+            }
+          ]
+        },
+        "c_ResultadosBusqueda": {
+          "resultados": [
+            {
+              "nombre_grupo": "",
+              "foto_perfil": {
+                "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                "src": "",
+                "alt": ""
+              }
+            }
+          ]
+        },
+        "c_ResultadosPerfil": {
+          "opciones": [
+            {
+              "texto": "Perfil",
+              "icono": "editarPVector.svg"
+            },
+            {
+              "texto": "Cerrar sesión",
+              "icono": "cerrarVector.svg"
+            }
+          ]
+        },
+        "c_ResultadosNotif": {
+          "notificaciones": [
+            {
+              "nombre_grupo": "",
+              "visto": false,
+              "mensaje": ""
+            }
+          ]
+        },
+        "c_PerfilRama_Box": {
+          "nombre_rama": "",
+          "nombre_clan": "",
+          "nombre_grupo": "",
+          "banner": {
+            "slot_imagen": "SUBIR_IMAGEN_AQUI",
+            "src": "",
+            "alt": ""
+          },
+          "foto_perfil": {
+            "slot_imagen": "SUBIR_IMAGEN_AQUI",
+            "src": "",
+            "alt": ""
+          },
+          "datos_cuenta": [
+            {
+              "etiqueta": "Seguidores",
+              "icono": "seguidoresVector.svg",
+              "valor": 0
+            },
+            {
+              "etiqueta": "Beneficiarios",
+              "icono": "beneficiariosVector.svg",
+              "valor": 0
+            }
+          ],
+          "descripcion": [
+            {
+              "campo": "",
+              "valor": ""
+            }
+          ],
+          "enlaces": [
+            {
+              "texto": "Ubicación",
+              "clase_color": "t_explos",
+              "url": ""
+            },
+            {
+              "texto": "Instagram",
+              "clase_color": "t_pios",
+              "url": ""
+            },
+            {
+              "texto": "Facebook",
+              "clase_color": "t_lobatos",
+              "url": ""
+            },
+            {
+              "texto": "WhatsApp",
+              "clase_color": "t_scout",
+              "url": ""
+            },
+            {
+              "texto": "Drive",
+              "clase_color": "t_roberts",
+              "url": ""
+            }
+          ],
+          "botones": [
+            {
+              "texto": "Seguir",
+              "toggle": true,
+              "seguido": false
+            },
+            {
+              "texto": "Enviar Solicitud"
+            },
+            {
+              "texto": "Compartir"
+            }
+          ]
+        }
+      },
+      "c_GrpPestanas-c_papelFondo": {
+        "c_GrpPestanas": [
+          {
+            "texto": "",
+            "aria_label": "Historia",
+            "controla": "c_papelFondo_Historia"
+          },
+          {
+            "texto": "",
+            "aria_label": "Mística",
+            "controla": "c_papelFondo_Mistica"
+          },
+          {
+            "texto": "",
+            "aria_label": "Proyectos",
+            "controla": "c_papelFondo_Proyectos"
+          },
+          {
+            "texto": "",
+            "aria_label": "Galería",
+            "controla": "c_papelFondo_Galeria_Publica"
+          }
+        ],
+        "c_papelFondo_Historia": {
+          "posts": [
+            {
+              "clase": "c_PostH",
+              "autor": {
+                "nombre_grupo": "",
+                "foto_perfil_grupo": {
+                  "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                  "src": "",
+                  "alt": ""
+                }
+              },
+              "etiquetas": [
+                {
+                  "texto": "",
+                  "clase_color": ""
+                }
+              ],
+              "fotografia": [
+                {
+                  "slot": 1,
+                  "src": ""
+                },
+                {
+                  "slot": 2,
+                  "src": ""
+                },
+                {
+                  "slot": 3,
+                  "src": ""
+                },
+                {
+                  "slot": 4,
+                  "src": ""
+                },
+                {
+                  "slot": 5,
+                  "src": ""
+                }
+              ],
+              "interacciones": {
+                "gustar": 0,
+                "comentario": 0,
+                "compartir": 0,
+                "guardados": 0
+              },
+              "c_Comentario": {
+                "comentarioNew": {
+                  "nombre_usuario": "",
+                  "foto_perfil": {
+                    "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                    "src": "",
+                    "alt": ""
+                  },
+                  "texto": "",
+                  "boton": "Enviar"
+                },
+                "comentarios": [
+                  {
+                    "nombre_usuario": "",
+                    "foto_perfil": {
+                      "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                      "src": "",
+                      "alt": ""
+                    },
+                    "texto": "",
+                    "interacciones": {
+                      "gustar": 0,
+                      "comentario": 0
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "clase": "c_PostV",
+              "autor": {
+                "nombre_grupo": "",
+                "foto_perfil_grupo": {
+                  "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                  "src": "",
+                  "alt": ""
+                }
+              },
+              "etiquetas": [
+                {
+                  "texto": "",
+                  "clase_color": ""
+                }
+              ],
+              "fotografia": [
+                {
+                  "slot": 1,
+                  "src": ""
+                },
+                {
+                  "slot": 2,
+                  "src": ""
+                },
+                {
+                  "slot": 3,
+                  "src": ""
+                },
+                {
+                  "slot": 4,
+                  "src": ""
+                },
+                {
+                  "slot": 5,
+                  "src": ""
+                }
+              ],
+              "interacciones": {
+                "gustar": 0,
+                "comentario": 0,
+                "compartir": 0,
+                "guardados": 0
+              },
+              "c_Comentario": {
+                "comentarioNew": {
+                  "nombre_usuario": "",
+                  "foto_perfil": {
+                    "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                    "src": "",
+                    "alt": ""
+                  },
+                  "texto": "",
+                  "boton": "Enviar"
+                },
+                "comentarios": [
+                  {
+                    "nombre_usuario": "",
+                    "foto_perfil": {
+                      "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                      "src": "",
+                      "alt": ""
+                    },
+                    "texto": "",
+                    "interacciones": {
+                      "gustar": 0,
+                      "comentario": 0
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "clase": "c_PostTxt",
+              "autor": {
+                "nombre_grupo": "",
+                "foto_perfil_grupo": {
+                  "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                  "src": "",
+                  "alt": ""
+                }
+              },
+              "etiquetas": [
+                {
+                  "texto": "",
+                  "clase_color": ""
+                }
+              ],
+              "texto": [
+                {
+                  "h2": "",
+                  "p": ""
+                }
+              ],
+              "fotografia": [
+                {
+                  "slot": 1,
+                  "src": ""
+                },
+                {
+                  "slot": 2,
+                  "src": ""
+                },
+                {
+                  "slot": 3,
+                  "src": ""
+                },
+                {
+                  "slot": 4,
+                  "src": ""
+                },
+                {
+                  "slot": 5,
+                  "src": ""
+                }
+              ],
+              "interacciones": {
+                "gustar": 0,
+                "comentario": 0,
+                "compartir": 0,
+                "guardados": 0
+              },
+              "c_Comentario": {
+                "comentarioNew": {
+                  "nombre_usuario": "",
+                  "foto_perfil": {
+                    "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                    "src": "",
+                    "alt": ""
+                  },
+                  "texto": "",
+                  "boton": "Enviar"
+                },
+                "comentarios": [
+                  {
+                    "nombre_usuario": "",
+                    "foto_perfil": {
+                      "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                      "src": "",
+                      "alt": ""
+                    },
+                    "texto": "",
+                    "interacciones": {
+                      "gustar": 0,
+                      "comentario": 0
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "c_papelFondo_Mistica": {
+          "posts": [
+            {
+              "clase": "c_PostH",
+              "autor": {
+                "nombre_grupo": "",
+                "foto_perfil_grupo": {
+                  "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                  "src": "",
+                  "alt": ""
+                }
+              },
+              "etiquetas": [
+                {
+                  "texto": "",
+                  "clase_color": ""
+                }
+              ],
+              "fotografia": [
+                {
+                  "slot": 1,
+                  "src": ""
+                },
+                {
+                  "slot": 2,
+                  "src": ""
+                },
+                {
+                  "slot": 3,
+                  "src": ""
+                },
+                {
+                  "slot": 4,
+                  "src": ""
+                },
+                {
+                  "slot": 5,
+                  "src": ""
+                }
+              ],
+              "interacciones": {
+                "gustar": 0,
+                "comentario": 0,
+                "compartir": 0,
+                "guardados": 0
+              },
+              "c_Comentario": {
+                "comentarioNew": {
+                  "nombre_usuario": "",
+                  "foto_perfil": {
+                    "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                    "src": "",
+                    "alt": ""
+                  },
+                  "texto": "",
+                  "boton": "Enviar"
+                },
+                "comentarios": [
+                  {
+                    "nombre_usuario": "",
+                    "foto_perfil": {
+                      "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                      "src": "",
+                      "alt": ""
+                    },
+                    "texto": "",
+                    "interacciones": {
+                      "gustar": 0,
+                      "comentario": 0
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "clase": "c_PostV",
+              "autor": {
+                "nombre_grupo": "",
+                "foto_perfil_grupo": {
+                  "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                  "src": "",
+                  "alt": ""
+                }
+              },
+              "etiquetas": [
+                {
+                  "texto": "",
+                  "clase_color": ""
+                }
+              ],
+              "fotografia": [
+                {
+                  "slot": 1,
+                  "src": ""
+                },
+                {
+                  "slot": 2,
+                  "src": ""
+                },
+                {
+                  "slot": 3,
+                  "src": ""
+                },
+                {
+                  "slot": 4,
+                  "src": ""
+                },
+                {
+                  "slot": 5,
+                  "src": ""
+                }
+              ],
+              "interacciones": {
+                "gustar": 0,
+                "comentario": 0,
+                "compartir": 0,
+                "guardados": 0
+              },
+              "c_Comentario": {
+                "comentarioNew": {
+                  "nombre_usuario": "",
+                  "foto_perfil": {
+                    "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                    "src": "",
+                    "alt": ""
+                  },
+                  "texto": "",
+                  "boton": "Enviar"
+                },
+                "comentarios": [
+                  {
+                    "nombre_usuario": "",
+                    "foto_perfil": {
+                      "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                      "src": "",
+                      "alt": ""
+                    },
+                    "texto": "",
+                    "interacciones": {
+                      "gustar": 0,
+                      "comentario": 0
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "clase": "c_PostTxt",
+              "autor": {
+                "nombre_grupo": "",
+                "foto_perfil_grupo": {
+                  "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                  "src": "",
+                  "alt": ""
+                }
+              },
+              "etiquetas": [
+                {
+                  "texto": "",
+                  "clase_color": ""
+                }
+              ],
+              "texto": [
+                {
+                  "h2": "",
+                  "p": ""
+                }
+              ],
+              "fotografia": [
+                {
+                  "slot": 1,
+                  "src": ""
+                },
+                {
+                  "slot": 2,
+                  "src": ""
+                },
+                {
+                  "slot": 3,
+                  "src": ""
+                },
+                {
+                  "slot": 4,
+                  "src": ""
+                },
+                {
+                  "slot": 5,
+                  "src": ""
+                }
+              ],
+              "interacciones": {
+                "gustar": 0,
+                "comentario": 0,
+                "compartir": 0,
+                "guardados": 0
+              },
+              "c_Comentario": {
+                "comentarioNew": {
+                  "nombre_usuario": "",
+                  "foto_perfil": {
+                    "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                    "src": "",
+                    "alt": ""
+                  },
+                  "texto": "",
+                  "boton": "Enviar"
+                },
+                "comentarios": [
+                  {
+                    "nombre_usuario": "",
+                    "foto_perfil": {
+                      "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                      "src": "",
+                      "alt": ""
+                    },
+                    "texto": "",
+                    "interacciones": {
+                      "gustar": 0,
+                      "comentario": 0
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "c_papelFondo_Proyectos": {
+          "posts": [
+            {
+              "clase": "c_PostH",
+              "autor": {
+                "nombre_grupo": "",
+                "foto_perfil_grupo": {
+                  "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                  "src": "",
+                  "alt": ""
+                }
+              },
+              "etiquetas": [
+                {
+                  "texto": "",
+                  "clase_color": ""
+                }
+              ],
+              "fotografia": [
+                {
+                  "slot": 1,
+                  "src": ""
+                },
+                {
+                  "slot": 2,
+                  "src": ""
+                },
+                {
+                  "slot": 3,
+                  "src": ""
+                },
+                {
+                  "slot": 4,
+                  "src": ""
+                },
+                {
+                  "slot": 5,
+                  "src": ""
+                }
+              ],
+              "interacciones": {
+                "gustar": 0,
+                "comentario": 0,
+                "compartir": 0,
+                "guardados": 0
+              },
+              "c_Comentario": {
+                "comentarioNew": {
+                  "nombre_usuario": "",
+                  "foto_perfil": {
+                    "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                    "src": "",
+                    "alt": ""
+                  },
+                  "texto": "",
+                  "boton": "Enviar"
+                },
+                "comentarios": [
+                  {
+                    "nombre_usuario": "",
+                    "foto_perfil": {
+                      "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                      "src": "",
+                      "alt": ""
+                    },
+                    "texto": "",
+                    "interacciones": {
+                      "gustar": 0,
+                      "comentario": 0
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "clase": "c_PostV",
+              "autor": {
+                "nombre_grupo": "",
+                "foto_perfil_grupo": {
+                  "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                  "src": "",
+                  "alt": ""
+                }
+              },
+              "etiquetas": [
+                {
+                  "texto": "",
+                  "clase_color": ""
+                }
+              ],
+              "fotografia": [
+                {
+                  "slot": 1,
+                  "src": ""
+                },
+                {
+                  "slot": 2,
+                  "src": ""
+                },
+                {
+                  "slot": 3,
+                  "src": ""
+                },
+                {
+                  "slot": 4,
+                  "src": ""
+                },
+                {
+                  "slot": 5,
+                  "src": ""
+                }
+              ],
+              "interacciones": {
+                "gustar": 0,
+                "comentario": 0,
+                "compartir": 0,
+                "guardados": 0
+              },
+              "c_Comentario": {
+                "comentarioNew": {
+                  "nombre_usuario": "",
+                  "foto_perfil": {
+                    "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                    "src": "",
+                    "alt": ""
+                  },
+                  "texto": "",
+                  "boton": "Enviar"
+                },
+                "comentarios": [
+                  {
+                    "nombre_usuario": "",
+                    "foto_perfil": {
+                      "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                      "src": "",
+                      "alt": ""
+                    },
+                    "texto": "",
+                    "interacciones": {
+                      "gustar": 0,
+                      "comentario": 0
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "clase": "c_PostTxt",
+              "autor": {
+                "nombre_grupo": "",
+                "foto_perfil_grupo": {
+                  "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                  "src": "",
+                  "alt": ""
+                }
+              },
+              "etiquetas": [
+                {
+                  "texto": "",
+                  "clase_color": ""
+                }
+              ],
+              "texto": [
+                {
+                  "h2": "",
+                  "p": ""
+                }
+              ],
+              "fotografia": [
+                {
+                  "slot": 1,
+                  "src": ""
+                },
+                {
+                  "slot": 2,
+                  "src": ""
+                },
+                {
+                  "slot": 3,
+                  "src": ""
+                },
+                {
+                  "slot": 4,
+                  "src": ""
+                },
+                {
+                  "slot": 5,
+                  "src": ""
+                }
+              ],
+              "interacciones": {
+                "gustar": 0,
+                "comentario": 0,
+                "compartir": 0,
+                "guardados": 0
+              },
+              "c_Comentario": {
+                "comentarioNew": {
+                  "nombre_usuario": "",
+                  "foto_perfil": {
+                    "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                    "src": "",
+                    "alt": ""
+                  },
+                  "texto": "",
+                  "boton": "Enviar"
+                },
+                "comentarios": [
+                  {
+                    "nombre_usuario": "",
+                    "foto_perfil": {
+                      "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                      "src": "",
+                      "alt": ""
+                    },
+                    "texto": "",
+                    "interacciones": {
+                      "gustar": 0,
+                      "comentario": 0
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "c_papelFondo_Galeria_Publica": {
+          "contenedor_Galeria": {
+            "pestanas": [
+              {
+                "texto": "Pública",
+                "controla": "c_papelFondo_Galeria_Publica"
+              },
+              {
+                "texto": "Privada",
+                "controla": "c_papelFondo_Galeria_Privada"
+              }
+            ]
+          },
+          "posts": [
+            {
+              "clase": "c_PostH",
+              "autor": {
+                "nombre_grupo": "",
+                "foto_perfil_grupo": {
+                  "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                  "src": "",
+                  "alt": ""
+                }
+              },
+              "etiquetas": [
+                {
+                  "texto": "",
+                  "clase_color": ""
+                }
+              ],
+              "fotografia": [
+                {
+                  "slot": 1,
+                  "src": ""
+                },
+                {
+                  "slot": 2,
+                  "src": ""
+                },
+                {
+                  "slot": 3,
+                  "src": ""
+                },
+                {
+                  "slot": 4,
+                  "src": ""
+                },
+                {
+                  "slot": 5,
+                  "src": ""
+                }
+              ],
+              "interacciones": {
+                "gustar": 0,
+                "comentario": 0,
+                "compartir": 0,
+                "guardados": 0
+              },
+              "c_Comentario": {
+                "comentarioNew": {
+                  "nombre_usuario": "",
+                  "foto_perfil": {
+                    "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                    "src": "",
+                    "alt": ""
+                  },
+                  "texto": "",
+                  "boton": "Enviar"
+                },
+                "comentarios": [
+                  {
+                    "nombre_usuario": "",
+                    "foto_perfil": {
+                      "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                      "src": "",
+                      "alt": ""
+                    },
+                    "texto": "",
+                    "interacciones": {
+                      "gustar": 0,
+                      "comentario": 0
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "clase": "c_PostV",
+              "autor": {
+                "nombre_grupo": "",
+                "foto_perfil_grupo": {
+                  "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                  "src": "",
+                  "alt": ""
+                }
+              },
+              "etiquetas": [
+                {
+                  "texto": "",
+                  "clase_color": ""
+                }
+              ],
+              "fotografia": [
+                {
+                  "slot": 1,
+                  "src": ""
+                },
+                {
+                  "slot": 2,
+                  "src": ""
+                },
+                {
+                  "slot": 3,
+                  "src": ""
+                },
+                {
+                  "slot": 4,
+                  "src": ""
+                },
+                {
+                  "slot": 5,
+                  "src": ""
+                }
+              ],
+              "interacciones": {
+                "gustar": 0,
+                "comentario": 0,
+                "compartir": 0,
+                "guardados": 0
+              },
+              "c_Comentario": {
+                "comentarioNew": {
+                  "nombre_usuario": "",
+                  "foto_perfil": {
+                    "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                    "src": "",
+                    "alt": ""
+                  },
+                  "texto": "",
+                  "boton": "Enviar"
+                },
+                "comentarios": [
+                  {
+                    "nombre_usuario": "",
+                    "foto_perfil": {
+                      "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                      "src": "",
+                      "alt": ""
+                    },
+                    "texto": "",
+                    "interacciones": {
+                      "gustar": 0,
+                      "comentario": 0
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "clase": "c_PostTxt",
+              "autor": {
+                "nombre_grupo": "",
+                "foto_perfil_grupo": {
+                  "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                  "src": "",
+                  "alt": ""
+                }
+              },
+              "etiquetas": [
+                {
+                  "texto": "",
+                  "clase_color": ""
+                }
+              ],
+              "texto": [
+                {
+                  "h2": "",
+                  "p": ""
+                }
+              ],
+              "fotografia": [
+                {
+                  "slot": 1,
+                  "src": ""
+                },
+                {
+                  "slot": 2,
+                  "src": ""
+                },
+                {
+                  "slot": 3,
+                  "src": ""
+                },
+                {
+                  "slot": 4,
+                  "src": ""
+                },
+                {
+                  "slot": 5,
+                  "src": ""
+                }
+              ],
+              "interacciones": {
+                "gustar": 0,
+                "comentario": 0,
+                "compartir": 0,
+                "guardados": 0
+              },
+              "c_Comentario": {
+                "comentarioNew": {
+                  "nombre_usuario": "",
+                  "foto_perfil": {
+                    "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                    "src": "",
+                    "alt": ""
+                  },
+                  "texto": "",
+                  "boton": "Enviar"
+                },
+                "comentarios": [
+                  {
+                    "nombre_usuario": "",
+                    "foto_perfil": {
+                      "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                      "src": "",
+                      "alt": ""
+                    },
+                    "texto": "",
+                    "interacciones": {
+                      "gustar": 0,
+                      "comentario": 0
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "c_papelFondo_Galeria_Privada": {
+          "contenedor_Galeria": {
+            "pestanas": [
+              {
+                "texto": "Pública",
+                "controla": "c_papelFondo_Galeria_Publica"
+              },
+              {
+                "texto": "Privada",
+                "controla": "c_papelFondo_Galeria_Privada"
+              }
+            ]
+          },
+          "posts": [
+            {
+              "clase": "c_PostH",
+              "autor": {
+                "nombre_grupo": "",
+                "foto_perfil_grupo": {
+                  "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                  "src": "",
+                  "alt": ""
+                }
+              },
+              "etiquetas": [
+                {
+                  "texto": "",
+                  "clase_color": ""
+                }
+              ],
+              "fotografia": [
+                {
+                  "slot": 1,
+                  "src": ""
+                },
+                {
+                  "slot": 2,
+                  "src": ""
+                },
+                {
+                  "slot": 3,
+                  "src": ""
+                },
+                {
+                  "slot": 4,
+                  "src": ""
+                },
+                {
+                  "slot": 5,
+                  "src": ""
+                }
+              ],
+              "interacciones": {
+                "gustar": 0,
+                "comentario": 0,
+                "compartir": 0,
+                "guardados": 0
+              },
+              "c_Comentario": {
+                "comentarioNew": {
+                  "nombre_usuario": "",
+                  "foto_perfil": {
+                    "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                    "src": "",
+                    "alt": ""
+                  },
+                  "texto": "",
+                  "boton": "Enviar"
+                },
+                "comentarios": [
+                  {
+                    "nombre_usuario": "",
+                    "foto_perfil": {
+                      "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                      "src": "",
+                      "alt": ""
+                    },
+                    "texto": "",
+                    "interacciones": {
+                      "gustar": 0,
+                      "comentario": 0
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "clase": "c_PostV",
+              "autor": {
+                "nombre_grupo": "",
+                "foto_perfil_grupo": {
+                  "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                  "src": "",
+                  "alt": ""
+                }
+              },
+              "etiquetas": [
+                {
+                  "texto": "",
+                  "clase_color": ""
+                }
+              ],
+              "fotografia": [
+                {
+                  "slot": 1,
+                  "src": ""
+                },
+                {
+                  "slot": 2,
+                  "src": ""
+                },
+                {
+                  "slot": 3,
+                  "src": ""
+                },
+                {
+                  "slot": 4,
+                  "src": ""
+                },
+                {
+                  "slot": 5,
+                  "src": ""
+                }
+              ],
+              "interacciones": {
+                "gustar": 0,
+                "comentario": 0,
+                "compartir": 0,
+                "guardados": 0
+              },
+              "c_Comentario": {
+                "comentarioNew": {
+                  "nombre_usuario": "",
+                  "foto_perfil": {
+                    "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                    "src": "",
+                    "alt": ""
+                  },
+                  "texto": "",
+                  "boton": "Enviar"
+                },
+                "comentarios": [
+                  {
+                    "nombre_usuario": "",
+                    "foto_perfil": {
+                      "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                      "src": "",
+                      "alt": ""
+                    },
+                    "texto": "",
+                    "interacciones": {
+                      "gustar": 0,
+                      "comentario": 0
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "clase": "c_PostTxt",
+              "autor": {
+                "nombre_grupo": "",
+                "foto_perfil_grupo": {
+                  "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                  "src": "",
+                  "alt": ""
+                }
+              },
+              "etiquetas": [
+                {
+                  "texto": "",
+                  "clase_color": ""
+                }
+              ],
+              "texto": [
+                {
+                  "h2": "",
+                  "p": ""
+                }
+              ],
+              "fotografia": [
+                {
+                  "slot": 1,
+                  "src": ""
+                },
+                {
+                  "slot": 2,
+                  "src": ""
+                },
+                {
+                  "slot": 3,
+                  "src": ""
+                },
+                {
+                  "slot": 4,
+                  "src": ""
+                },
+                {
+                  "slot": 5,
+                  "src": ""
+                }
+              ],
+              "interacciones": {
+                "gustar": 0,
+                "comentario": 0,
+                "compartir": 0,
+                "guardados": 0
+              },
+              "c_Comentario": {
+                "comentarioNew": {
+                  "nombre_usuario": "",
+                  "foto_perfil": {
+                    "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                    "src": "",
+                    "alt": ""
+                  },
+                  "texto": "",
+                  "boton": "Enviar"
+                },
+                "comentarios": [
+                  {
+                    "nombre_usuario": "",
+                    "foto_perfil": {
+                      "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                      "src": "",
+                      "alt": ""
+                    },
+                    "texto": "",
+                    "interacciones": {
+                      "gustar": 0,
+                      "comentario": 0
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "c_nuevoPostTxt-Img": {
+        "nombre_grupo": "",
+        "foto_perfil": {
+          "slot_imagen": "SUBIR_IMAGEN_AQUI",
+          "src": "",
+          "alt": ""
+        },
+        "titulo": "",
+        "texto": "",
+        "panelFotos": [
+          {
+            "slot": 1,
+            "src": ""
+          },
+          {
+            "slot": 2,
+            "src": ""
+          },
+          {
+            "slot": 3,
+            "src": ""
+          },
+          {
+            "slot": 4,
+            "src": ""
+          },
+          {
+            "slot": 5,
+            "src": ""
+          }
+        ],
+        "etiquetas_disponibles": [
+          {
+            "texto": "Lobatos",
+            "clase_color": "t_lobatos"
+          },
+          {
+            "texto": "Exploradores",
+            "clase_color": "t_explos"
+          },
+          {
+            "texto": "Pioneros",
+            "clase_color": "t_pios"
+          },
+          {
+            "texto": "Roberts",
+            "clase_color": "t_roberts"
+          },
+          {
+            "texto": "Historia",
+            "clase_color": "t_scout"
+          },
+          {
+            "texto": "Mística",
+            "clase_color": "t_scout"
+          },
+          {
+            "texto": "Proyectos",
+            "clase_color": "t_scout"
+          },
+          {
+            "texto": "Galería",
+            "clase_color": "t_scout"
+          }
+        ],
+        "botones": [
+          {
+            "texto": "Cancelar",
+            "tipo": "button"
+          },
+          {
+            "texto": "Publicar",
+            "tipo": "submit"
+          }
+        ]
+      }
+    },
+    "indexPerfilUsuario.html": {
+      "parte_Superior": {
+        "menu_Superior": {
+          "pestanas": [
+            {
+              "texto": "Perfil",
+              "aria_label": "Perfil",
+              "controla": "resultadosPerfil"
+            },
+            {
+              "texto": "Buscar",
+              "aria_label": "Buscar",
+              "controla": "resultadosBusqueda"
+            },
+            {
+              "texto": "Notificaciones",
+              "aria_label": "Notificaciones",
+              "controla": "resultadosNotif"
+            }
+          ]
+        },
+        "c_ResultadosBusqueda": {
+          "resultados": [
+            {
+              "nombre_grupo": "",
+              "foto_perfil": {
+                "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                "src": "",
+                "alt": ""
+              }
+            }
+          ]
+        },
+        "c_ResultadosPerfil": {
+          "opciones": [
+            {
+              "texto": "Perfil",
+              "icono": "editarPVector.svg"
+            },
+            {
+              "texto": "Cerrar sesión",
+              "icono": "cerrarVector.svg"
+            }
+          ]
+        },
+        "c_ResultadosNotif": {
+          "notificaciones": [
+            {
+              "nombre_grupo": "",
+              "visto": false,
+              "mensaje": ""
+            }
+          ]
+        },
+        "c_PerfilUsuario_Box": {
+          "nombre_usuario": "",
+          "nombre_grupo": "",
+          "banner": {
+            "slot_imagen": "SUBIR_IMAGEN_AQUI",
+            "src": "",
+            "alt": ""
+          },
+          "foto_perfil": {
+            "slot_imagen": "SUBIR_IMAGEN_AQUI",
+            "src": "",
+            "alt": ""
+          },
+          "datos_cuenta": [
+            {
+              "etiqueta": "Seguidos",
+              "icono": "scoutVectorRed.svg",
+              "valor": 0
+            },
+            {
+              "etiqueta": "Post",
+              "icono": "postVector.svg",
+              "valor": 0
+            }
+          ],
+          "descripcion": [
+            {
+              "campo": "",
+              "valor": ""
+            }
+          ],
+          "enlaces": [
+            {
+              "texto": "Instagram",
+              "clase_color": "t_pios",
+              "url": ""
+            },
+            {
+              "texto": "Facebook",
+              "clase_color": "t_lobatos",
+              "url": ""
+            },
+            {
+              "texto": "WhatsApp",
+              "clase_color": "t_scout",
+              "url": ""
+            }
+          ],
+          "botones": [
+            {
+              "texto": "Seguir",
+              "toggle": true,
+              "seguido": false
+            },
+            {
+              "texto": "Compartir"
+            }
+          ]
+        },
+        "c_EditarPerfil": {
+          "banner": {
+            "slot_imagen": "SUBIR_IMAGEN_AQUI",
+            "src": "",
+            "alt": ""
+          },
+          "foto_perfil": {
+            "slot_imagen": "SUBIR_IMAGEN_AQUI",
+            "src": "",
+            "alt": ""
+          },
+          "nombre_usuario": "",
+          "grupo": "",
+          "descripcion": [
+            {
+              "campo": "",
+              "valor": ""
+            }
+          ],
+          "boton_nuevo_enlace": {
+            "texto": "Nuevo Enlace",
+            "controla": "c_NuevoEnlace"
+          },
+          "c_NuevoEnlace": {
+            "campos": [
+              {
+                "id": "url",
+                "etiqueta": "URL",
+                "valor": ""
+              },
+              {
+                "id": "titulo",
+                "etiqueta": "Título",
+                "valor": ""
+              }
+            ],
+            "etiquetas_disponibles": [
+              {
+                "texto": "Lobatos",
+                "clase_color": "t_lobatos"
+              },
+              {
+                "texto": "Exploradores",
+                "clase_color": "t_explos"
+              },
+              {
+                "texto": "Pioneros",
+                "clase_color": "t_pios"
+              },
+              {
+                "texto": "Roberts",
+                "clase_color": "t_roberts"
+              },
+              {
+                "texto": "Scout",
+                "clase_color": "t_scout"
+              }
+            ],
+            "boton_guardar": "Guardar"
+          }
+        }
+      },
+      "c_GrpPestanas-c_papelFondo": {
+        "c_GrpPestanas": [
+          {
+            "texto": "",
+            "aria_label": "Post",
+            "controla": "c_papelFondo_Posts"
+          },
+          {
+            "texto": "",
+            "aria_label": "Guardado",
+            "controla": "c_papelFondo_Guardado"
+          }
+        ],
+        "c_papelFondo_Posts": {
+          "posts": [
+            {
+              "clase": "c_PostH",
+              "autor": {
+                "nombre_grupo": "",
+                "foto_perfil_grupo": {
+                  "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                  "src": "",
+                  "alt": ""
+                },
+                "nombre_usuario": ""
+              },
+              "etiquetas": [],
+              "fotografia": [
+                {
+                  "slot": 1,
+                  "src": ""
+                },
+                {
+                  "slot": 2,
+                  "src": ""
+                },
+                {
+                  "slot": 3,
+                  "src": ""
+                },
+                {
+                  "slot": 4,
+                  "src": ""
+                },
+                {
+                  "slot": 5,
+                  "src": ""
+                }
+              ],
+              "interacciones": {
+                "gustar": 0,
+                "comentario": 0,
+                "compartir": 0,
+                "guardados": 0
+              },
+              "c_Comentario": {
+                "comentarioNew": {
+                  "nombre_usuario": "",
+                  "foto_perfil": {
+                    "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                    "src": "",
+                    "alt": ""
+                  },
+                  "texto": "",
+                  "boton": "Enviar"
+                },
+                "comentarios": [
+                  {
+                    "nombre_usuario": "",
+                    "foto_perfil": {
+                      "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                      "src": "",
+                      "alt": ""
+                    },
+                    "texto": "",
+                    "interacciones": {
+                      "gustar": 0,
+                      "comentario": 0
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "clase": "c_PostV",
+              "autor": {
+                "nombre_grupo": "",
+                "foto_perfil_grupo": {
+                  "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                  "src": "",
+                  "alt": ""
+                },
+                "nombre_usuario": ""
+              },
+              "etiquetas": [],
+              "fotografia": [
+                {
+                  "slot": 1,
+                  "src": ""
+                },
+                {
+                  "slot": 2,
+                  "src": ""
+                },
+                {
+                  "slot": 3,
+                  "src": ""
+                },
+                {
+                  "slot": 4,
+                  "src": ""
+                },
+                {
+                  "slot": 5,
+                  "src": ""
+                }
+              ],
+              "interacciones": {
+                "gustar": 0,
+                "comentario": 0,
+                "compartir": 0,
+                "guardados": 0
+              },
+              "c_Comentario": {
+                "comentarioNew": {
+                  "nombre_usuario": "",
+                  "foto_perfil": {
+                    "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                    "src": "",
+                    "alt": ""
+                  },
+                  "texto": "",
+                  "boton": "Enviar"
+                },
+                "comentarios": [
+                  {
+                    "nombre_usuario": "",
+                    "foto_perfil": {
+                      "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                      "src": "",
+                      "alt": ""
+                    },
+                    "texto": "",
+                    "interacciones": {
+                      "gustar": 0,
+                      "comentario": 0
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "clase": "c_PostTxt",
+              "autor": {
+                "nombre_grupo": "",
+                "foto_perfil_grupo": {
+                  "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                  "src": "",
+                  "alt": ""
+                },
+                "nombre_usuario": ""
+              },
+              "etiquetas": [
+                {
+                  "texto": "",
+                  "clase_color": ""
+                }
+              ],
+              "texto": [
+                {
+                  "h2": "",
+                  "p": ""
+                }
+              ],
+              "interacciones": {
+                "gustar": 0,
+                "comentario": 0,
+                "compartir": 0,
+                "guardados": 0
+              },
+              "c_Comentario": {
+                "comentarioNew": {
+                  "nombre_usuario": "",
+                  "foto_perfil": {
+                    "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                    "src": "",
+                    "alt": ""
+                  },
+                  "texto": "",
+                  "boton": "Enviar"
+                },
+                "comentarios": [
+                  {
+                    "nombre_usuario": "",
+                    "foto_perfil": {
+                      "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                      "src": "",
+                      "alt": ""
+                    },
+                    "texto": "",
+                    "interacciones": {
+                      "gustar": 0,
+                      "comentario": 0
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "c_papelFondo_Guardado": {
+          "posts": [
+            {
+              "clase": "c_PostH",
+              "autor": {
+                "nombre_grupo": "",
+                "foto_perfil_grupo": {
+                  "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                  "src": "",
+                  "alt": ""
+                }
+              },
+              "etiquetas": [],
+              "fotografia": [
+                {
+                  "slot": 1,
+                  "src": ""
+                },
+                {
+                  "slot": 2,
+                  "src": ""
+                },
+                {
+                  "slot": 3,
+                  "src": ""
+                },
+                {
+                  "slot": 4,
+                  "src": ""
+                },
+                {
+                  "slot": 5,
+                  "src": ""
+                }
+              ],
+              "interacciones": {
+                "gustar": 0,
+                "comentario": 0,
+                "compartir": 0,
+                "guardados": 0
+              },
+              "c_Comentario": {
+                "comentarioNew": {
+                  "nombre_usuario": "",
+                  "foto_perfil": {
+                    "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                    "src": "",
+                    "alt": ""
+                  },
+                  "texto": "",
+                  "boton": "Enviar"
+                },
+                "comentarios": [
+                  {
+                    "nombre_usuario": "",
+                    "foto_perfil": {
+                      "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                      "src": "",
+                      "alt": ""
+                    },
+                    "texto": "",
+                    "interacciones": {
+                      "gustar": 0,
+                      "comentario": 0
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "clase": "c_PostV",
+              "autor": {
+                "nombre_grupo": "",
+                "foto_perfil_grupo": {
+                  "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                  "src": "",
+                  "alt": ""
+                }
+              },
+              "etiquetas": [],
+              "fotografia": [
+                {
+                  "slot": 1,
+                  "src": ""
+                },
+                {
+                  "slot": 2,
+                  "src": ""
+                },
+                {
+                  "slot": 3,
+                  "src": ""
+                },
+                {
+                  "slot": 4,
+                  "src": ""
+                },
+                {
+                  "slot": 5,
+                  "src": ""
+                }
+              ],
+              "interacciones": {
+                "gustar": 0,
+                "comentario": 0,
+                "compartir": 0,
+                "guardados": 0
+              },
+              "c_Comentario": {
+                "comentarioNew": {
+                  "nombre_usuario": "",
+                  "foto_perfil": {
+                    "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                    "src": "",
+                    "alt": ""
+                  },
+                  "texto": "",
+                  "boton": "Enviar"
+                },
+                "comentarios": [
+                  {
+                    "nombre_usuario": "",
+                    "foto_perfil": {
+                      "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                      "src": "",
+                      "alt": ""
+                    },
+                    "texto": "",
+                    "interacciones": {
+                      "gustar": 0,
+                      "comentario": 0
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "clase": "c_PostTxt",
+              "autor": {
+                "nombre_grupo": "",
+                "foto_perfil_grupo": {
+                  "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                  "src": "",
+                  "alt": ""
+                }
+              },
+              "etiquetas": [
+                {
+                  "texto": "",
+                  "clase_color": ""
+                }
+              ],
+              "texto": [
+                {
+                  "h2": "",
+                  "p": ""
+                }
+              ],
+              "interacciones": {
+                "gustar": 0,
+                "comentario": 0,
+                "compartir": 0,
+                "guardados": 0
+              },
+              "c_Comentario": {
+                "comentarioNew": {
+                  "nombre_usuario": "",
+                  "foto_perfil": {
+                    "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                    "src": "",
+                    "alt": ""
+                  },
+                  "texto": "",
+                  "boton": "Enviar"
+                },
+                "comentarios": [
+                  {
+                    "nombre_usuario": "",
+                    "foto_perfil": {
+                      "slot_imagen": "SUBIR_IMAGEN_AQUI",
+                      "src": "",
+                      "alt": ""
+                    },
+                    "texto": "",
+                    "interacciones": {
+                      "gustar": 0,
+                      "comentario": 0
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "c_nuevoPostTxt-Img": {
+        "nombre_grupo": "",
+        "foto_perfil": {
+          "slot_imagen": "SUBIR_IMAGEN_AQUI",
+          "src": "",
+          "alt": ""
+        },
+        "titulo": "",
+        "texto": "",
+        "panelFotos": [
+          {
+            "slot": 1,
+            "src": ""
+          },
+          {
+            "slot": 2,
+            "src": ""
+          },
+          {
+            "slot": 3,
+            "src": ""
+          },
+          {
+            "slot": 4,
+            "src": ""
+          },
+          {
+            "slot": 5,
+            "src": ""
+          }
+        ],
+        "etiquetas_disponibles": [
+          {
+            "texto": "Lobatos",
+            "clase_color": "t_lobatos"
+          },
+          {
+            "texto": "Exploradores",
+            "clase_color": "t_explos"
+          },
+          {
+            "texto": "Pioneros",
+            "clase_color": "t_pios"
+          },
+          {
+            "texto": "Roberts",
+            "clase_color": "t_roberts"
+          },
+          {
+            "texto": "Historia",
+            "clase_color": "t_scout"
+          },
+          {
+            "texto": "Mística",
+            "clase_color": "t_scout"
+          },
+          {
+            "texto": "Proyectos",
+            "clase_color": "t_scout"
+          },
+          {
+            "texto": "Galería",
+            "clase_color": "t_scout"
+          }
+        ],
+        "botones": [
+          {
+            "texto": "Cancelar",
+            "tipo": "button"
+          },
+          {
+            "texto": "Publicar",
+            "tipo": "submit"
+          }
+        ]
+      }
+    }
+  }
+}
